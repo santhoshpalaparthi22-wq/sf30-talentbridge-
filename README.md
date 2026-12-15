@@ -2,3 +2,4 @@
 Day1-Learnt About Fields & Relationships aswell as Fundamentals of Salesforce
 Day2-Learnt Tabs ,List View Controls,Objects(Lookup Relationship)
 Day3:Learnt about Many to Many (Junction Object , Relationship between master to master and cons of lookup and master)
+Day4-Learnt about Validation Rules Which Filters unneccesary or wrong scenarios.
