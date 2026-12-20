@@ -6,3 +6,4 @@ Day4-Learnt about Validation Rules Which Filters unneccesary or wrong scenarios.
 Day5-Learnt Permission sets and Enabled their access dynamically
 Day6-learnt Record trigger flows and records 
 Day7- Learnt Apex Execution and Debugging .
+Day8-Learnt Apex class , Debug handling and Duplicate Emails identification
