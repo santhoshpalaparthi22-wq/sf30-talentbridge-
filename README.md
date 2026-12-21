@@ -7,3 +7,4 @@ Day5-Learnt Permission sets and Enabled their access dynamically
 Day6-learnt Record trigger flows and records 
 Day7- Learnt Apex Execution and Debugging .
 Day8-Learnt Apex class , Debug handling and Duplicate Emails identification
+Day 9 -Learnt Soql Queries , Child to Parent Relationships and bind Apex Values for Avoiding Soql Injection
