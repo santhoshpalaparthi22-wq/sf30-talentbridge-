@@ -1,12 +1,13 @@
 # sf30-talentbridge-
-Day1-Learnt About Fields & Relationships aswell as Fundamentals of Salesforce
-Day2-Learnt Tabs ,List View Controls,Objects(Lookup Relationship)
-Day3:Learnt about Many to Many (Junction Object , Relationship between master to master and cons of lookup and master)
-Day4-Learnt about Validation Rules Which Filters unneccesary or wrong scenarios.
-Day5-Learnt Permission sets and Enabled their access dynamically
-Day6-learnt Record trigger flows and records 
-Day7- Learnt Apex Execution and Debugging .
-Day8-Learnt Apex class , Debug handling and Duplicate Emails identification
-Day 9 -Learnt Soql Queries , Child to Parent Relationships and bind Apex Values for Avoiding Soql Injection.
-Day 10-Learnt Apex DMl Operations.
+Day1-Learned About Fields & Relationships aswell as Fundamentals of Salesforce
+Day2-Learned Tabs ,List View Controls,Objects(Lookup Relationship)
+Day3:Learned about Many to Many (Junction Object , Relationship between master to master and cons of lookup and master)
+Day4-Learned about Validation Rules Which Filters unneccesary or wrong scenarios.
+Day5-Learned Permission sets and Enabled their access dynamically
+Day6-learned Record trigger flows and records 
+Day7- Learned Apex Execution and Debugging .
+Day8-Learned Apex class , Debug handling and Duplicate Emails identification
+Day 9 -Learned Soql Queries , Child to Parent Relationships and bind Apex Values for Avoiding Soql Injection.
+Day 10-Learned Apex DMl Operations.
 Day11-Learned Salesforce Governor Limits and Apex Bulkification by testing SOQL inside loops, fixing the issue with relationship queries, and implementing an alternative using Set and Map to process 150 records efficiently.
+Day 12- Learned Apex Trigger Handler patterns, bulkified duplicate application prevention using Sets and SOQL, used addError() to block duplicate records, and automated Job Opening closure using Trigger.oldMap when an Application moves to Hired.
