@@ -9,3 +9,4 @@ Day7- Learnt Apex Execution and Debugging .
 Day8-Learnt Apex class , Debug handling and Duplicate Emails identification
 Day 9 -Learnt Soql Queries , Child to Parent Relationships and bind Apex Values for Avoiding Soql Injection.
 Day 10-Learnt Apex DMl Operations.
+Day11-Learned Salesforce Governor Limits and Apex Bulkification by testing SOQL inside loops, fixing the issue with relationship queries, and implementing an alternative using Set and Map to process 150 records efficiently.
