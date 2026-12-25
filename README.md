@@ -12,3 +12,4 @@ Day 10-Learned Apex DMl Operations.
 Day11-Learned Salesforce Governor Limits and Apex Bulkification by testing SOQL inside loops, fixing the issue with relationship queries, and implementing an alternative using Set and Map to process 150 records efficiently.
 Day 12- Learned Apex Trigger Handler patterns, bulkified duplicate application prevention using Sets and SOQL, used addError() to block duplicate records, and automated Job Opening closure using Trigger.oldMap when an Application moves to Hired.
 Day 13: Learned Apex Test Classes, @TestSetup, assertion methods, bulk testing (200 records), and how to debug test failures and improve code coverage.
+Day 14: Reproduced and resolved a Salesforce SOQL 101 governor-limit incident by bulkifying Apex trigger logic, moving SOQL and DML outside loops, and adding a 150-record regression test; achieved 85% handler code coverage.
